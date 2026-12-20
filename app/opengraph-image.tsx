@@ -1,7 +1,7 @@
 export const dynamic = "force-static";
 import { ImageResponse } from "next/og";
 
-export const alt = "Pourik: marketplace growth partner. Pour into what grows.";
+export const alt = "Pourik: custom tumblers, bottles and home decor.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -35,10 +35,10 @@ export default function Image() {
           <div style={{ fontSize: 72, fontWeight: 700, letterSpacing: -1 }}>POURIK</div>
         </div>
         <div style={{ marginTop: 48, fontSize: 64, fontWeight: 700, letterSpacing: -1 }}>
-          Pour into what grows.
+          Made to be yours.
         </div>
         <div style={{ marginTop: 20, fontSize: 30, color: "#5b6270" }}>
-          Marketplace growth for brands on Amazon, Walmart and TikTok Shop
+          Custom tumblers, bottles and home decor, personalised one by one
         </div>
         <div
           style={{
@@ -49,7 +49,7 @@ export default function Image() {
             color: "#c79a2b",
           }}
         >
-          PEOPLE · IDEAS · BUSINESSES · BEYOND
+          THE STORE IS COMING SOON
         </div>
       </div>
     ),

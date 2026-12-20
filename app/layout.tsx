@@ -17,14 +17,14 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Pourik — People. Ideas. Businesses. Beyond.",
+  title: "Pourik: custom tumblers, bottles and home decor",
   description:
-    "Pourik is a marketplace growth partner for brands on Amazon, Walmart and TikTok Shop, powered by senior experts and AI-driven tools and insights. Based in Bangalore and London.",
+    "Pourik makes custom tumblers, bottles, home decor and gifts, personalised one by one. The store is coming soon.",
   metadataBase: new URL("https://www.pourik.com"),
   openGraph: {
-    title: "Pourik — People. Ideas. Businesses. Beyond.",
+    title: "Pourik: custom tumblers, bottles and home decor",
     description:
-      "Pour into what grows. Marketplace growth consulting from senior experts, backed by AI-driven tools and insights.",
+      "Custom tumblers, bottles, home decor and gifts, personalised one by one. Coming soon.",
     url: "https://www.pourik.com",
     siteName: "Pourik",
     type: "website",
@@ -39,13 +39,11 @@ const orgJsonLd = {
   url: site.url,
   logo: `${site.url}/icon`,
   email: site.email,
-  description:
-    "Marketplace growth partner for brands on Amazon, Walmart and TikTok Shop.",
   address: [
     { "@type": "PostalAddress", addressLocality: "Bangalore", addressCountry: "IN" },
     { "@type": "PostalAddress", addressLocality: "London", addressCountry: "GB" },
   ],
-  sameAs: site.social.map((s) => s.href),
+  ...(site.social.length > 0 && { sameAs: site.social.map((s) => s.href) }),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
