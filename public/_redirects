@@ -1,2 +1,16 @@
-/services /solutions 301
-/consulting /solutions 301
+# Pourik is the product brand. Consulting pages moved to Yevorika (Ranjan, 20 Dec 2026).
+# One hop each: destinations return 200.
+/solutions          https://yevorika.com/solutions/        301
+/solutions/         https://yevorika.com/solutions/        301
+/services           https://yevorika.com/solutions/        301
+/services/          https://yevorika.com/solutions/        301
+/consulting         https://yevorika.com/solutions/        301
+/consulting/        https://yevorika.com/solutions/        301
+/audit              https://yevorika.com/audit             301
+/audit/             https://yevorika.com/audit             301
+/people             https://yevorika.com/#people           301
+/people/            https://yevorika.com/#people           301
+/stories            https://yevorika.com/success-stories/  301
+/stories/           https://yevorika.com/success-stories/  301
+/faq                https://yevorika.com/#faq              301
+/faq/               https://yevorika.com/#faq              301

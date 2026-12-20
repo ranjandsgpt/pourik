@@ -22,29 +22,22 @@ export default function TermsPage() {
 
       <h2>1. About the Website</h2>
       <p>
-        The Website gives general information about Pourik&apos;s marketplace
-        growth consulting services and upcoming Pourik-owned brands. Nothing on
-        the Website is an offer to provide services or sell goods. Any
-        engagement is governed only by a separate written agreement between you
-        and Pourik.
+        The Website gives general information about Pourik and its upcoming
+        products. Nothing on the Website is an offer to sell goods. Terms for
+        any sale will be published on the Website before that sale.
       </p>
 
-      <h2>2. Free audit</h2>
+      <h2>2. Products shown on the Website</h2>
       <p>
-        We may offer a free, no-obligation audit of your marketplace presence.
-        We may accept or decline audit requests at our discretion. Audits are
-        based on information available to us at the time and are
-        recommendations only. They are not a promise or guarantee of any sales,
-        ranking, advertising or financial outcome.
+        Pictures on the Website show Pourik designs before launch. Final
+        products, colours and personalisation options may differ. Prices,
+        availability and product details will be published before any sale.
       </p>
 
-      <h2>3. No guarantee of results</h2>
+      <h2>3. Changes before launch</h2>
       <p>
-        Marketplace performance depends on many factors outside our control,
-        including marketplace policies and algorithms, competition, demand,
-        pricing and stock. We do not guarantee any specific result. Figures on
-        the Website that describe our people&apos;s experience relate to their
-        individual careers and are not results delivered by Pourik.
+        We may change, delay or withdraw any product line before it goes on
+        sale.
       </p>
 
       <h2>4. Intellectual property</h2>
@@ -53,10 +46,9 @@ export default function TermsPage() {
         belong to Pourik or its licensors and are protected by law. You may view
         and share pages for your own, non-commercial reference, but you may not
         copy, modify or reuse our content for commercial purposes without our
-        written permission. Amazon, Walmart, TikTok, Shopee, Lazada, Tokopedia
-        and other marketplace names are trademarks of their respective owners.
-        They are used only to describe where we offer services and do not imply
-        any affiliation or endorsement.
+        written permission. Any third-party names on the Website are trademarks
+        of their respective owners and do not imply any affiliation or
+        endorsement.
       </p>
 
       <h2>5. Acceptable use</h2>

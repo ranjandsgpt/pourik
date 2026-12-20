@@ -1,196 +1,167 @@
-import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
-import {
-  CtaBand,
-  Eyebrow,
-  FaqList,
-  GhostButton,
-  MarketplaceStrip,
-  PrimaryButton,
-  StatsStrip,
-  UpcomingCard,
-} from "@/components/Blocks";
-import NewsletterForm from "@/components/NewsletterForm";
-import { SolutionRow } from "@/components/Solutions";
+import { Eyebrow } from "@/components/Blocks";
+import EngravePreview from "@/components/EngravePreview";
+import Film from "@/components/Film";
+import NotifyForm from "@/components/NotifyForm";
+import { collections } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-
 export default function Home() {
   return (
     <>
-      {/* Hero */}
-      <section className="border-b border-line/80">
-        <div className="container-px mx-auto grid max-w-6xl gap-10 py-20 md:grid-cols-2 md:py-28">
-          <div>
-            <Eyebrow>People &middot; Ideas &middot; Businesses &middot; Beyond</Eyebrow>
-            <h1 className="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
-              Pour into what grows.
-            </h1>
-            <p className="mt-6 max-w-lg text-lg text-muted">
-              Pourik is a marketplace growth partner for brands on Amazon,
-              Walmart and TikTok Shop, with Southeast Asia&apos;s leading
-              marketplaces coming soon. Our network of senior marketplace,
-              retail media and ad-tech experts, backed by AI-driven tools and
-              insights, helps you put every rupee, pound and dollar of spend
-              where it works hardest.
+      {/* Hero with the film */}
+      <section className="bg-ink text-white">
+        <div className="container-px mx-auto grid max-w-6xl items-center gap-10 py-16 md:grid-cols-[2fr_3fr] md:py-20">
+          <div className="min-w-0">
+            <p className="text-sm font-semibold text-brand">
+              The Pourik store is coming soon
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
-              <PrimaryButton href="/audit">Get a free marketplace audit</PrimaryButton>
-              <GhostButton href="/people">Meet our people</GhostButton>
-            </div>
+            <h1 className="mt-3 font-display text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
+              Tumblers, bottles and home pieces, made to be yours.
+            </h1>
+            <p className="mt-5 max-w-lg text-lg text-white/75">
+              Pourik makes custom drinkware and home decor. Every piece can
+              carry a name, engraved one by one.
+            </p>
+            <a
+              href="#notify"
+              className="mt-8 inline-flex min-h-12 items-center rounded-full bg-brand px-6 text-sm font-semibold text-ink transition-colors hover:bg-brand-dark"
+            >
+              Tell me when it opens
+            </a>
           </div>
-          <div className="grid grid-cols-2 gap-4 self-start md:mt-4">
-            <div className="rounded-2xl border border-line bg-paper p-6">
-              <div className="font-display text-2xl font-semibold text-brand">
-                Pour
-              </div>
-              <p className="mt-2 text-sm text-muted">
-                From the Sanskrit <em>pūr</em> (पूर्): to fill completely, to
-                overflow. Abundance, poured where it counts.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-line bg-paper p-6">
-              <div className="font-display text-2xl font-semibold text-accent">
-                Ik
-              </div>
-              <p className="mt-2 text-sm text-muted">
-                <em>Ik</em> (ਇੱਕ), one: the first unit of value. In Mayan,{" "}
-                <em>Ik&apos;</em> is breath, the flow of life.
-              </p>
-            </div>
-            <div className="col-span-2 rounded-2xl border border-dashed border-line p-6 text-sm text-muted">
-              Pourik: the overflow of wealth. Take one unit of value and fill
-              it until it overflows. That is how we think about growth.{" "}
-              <Link href="/about" className="font-semibold text-brand hover:text-brand-dark">
-                Our story →
-              </Link>
-            </div>
+          <div className="min-w-0">
+            <Film />
           </div>
         </div>
       </section>
 
-      <StatsStrip />
-      <MarketplaceStrip />
+      {/* What Pourik makes */}
+      <section id="make" className="container-px mx-auto max-w-6xl scroll-mt-20 py-20">
+        <h2 className="font-display text-3xl font-semibold tracking-tight md:text-4xl">
+          What Pourik makes
+        </h2>
+        <p className="mt-3 text-muted">
+          Product pages open as each piece goes on sale.
+        </p>
+        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {collections.map((c) => (
+            <li key={c.name} className="overflow-hidden rounded-2xl border border-line bg-paper">
+              <Image
+                src={c.img}
+                alt={c.alt}
+                width={800}
+                height={600}
+                className="aspect-[4/3] w-full object-cover"
+              />
+              <div className="p-5">
+                <h3 className="font-display text-xl font-semibold">{c.name}</h3>
+                <p className="mt-1 text-sm text-muted">{c.line}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
 
-      {/* Solutions */}
-      <section className="container-px mx-auto max-w-6xl py-20">
-        <div className="mx-auto max-w-3xl text-center">
-          <Eyebrow>Solutions</Eyebrow>
-          <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight md:text-4xl">
-            Everything a marketplace brand needs to grow, with less guesswork.
-          </h2>
-        </div>
-        <div className="mt-14">
-          <SolutionRow />
-        </div>
-        <div className="mt-12 text-center">
-          <Link href="/solutions" className="text-sm font-semibold text-brand hover:text-brand-dark">
-            Explore our solutions →
-          </Link>
+      {/* Personalisation */}
+      <section id="personalise" className="scroll-mt-20 bg-ink text-white">
+        <div className="container-px mx-auto grid max-w-6xl items-center gap-10 py-20 md:grid-cols-[3fr_2fr]">
+          <Image
+            src="/media/engrave.jpg"
+            alt="A navy Pourik bottle being laser engraved with the name Aria"
+            width={1180}
+            height={500}
+            className="w-full rounded-2xl object-cover"
+          />
+          <div className="min-w-0">
+            <h2 className="font-display text-3xl font-semibold tracking-tight md:text-4xl">
+              Personalised, one by one.
+            </h2>
+            <p className="mt-4 mb-6 text-white/75">
+              A name or a short line, engraved on its own piece, so no two are
+              the same.
+            </p>
+            <EngravePreview />
+          </div>
         </div>
       </section>
 
-      {/* People */}
-      <section className="border-t border-line/80 bg-paper">
-        <div className="container-px mx-auto grid max-w-6xl gap-10 py-20 md:grid-cols-2 md:items-center">
-          <div>
-            <Eyebrow tone="accent">Our people</Eyebrow>
-            <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight md:text-4xl">
-              No faces on the billboard. Decades of combined experience behind the work.
+      {/* Gifts */}
+      <section className="bg-paper">
+        <div className="container-px mx-auto grid max-w-6xl items-center gap-10 py-20 md:grid-cols-[2fr_3fr]">
+          <div className="min-w-0">
+            <h2 className="font-display text-3xl font-semibold tracking-tight md:text-4xl">
+              Made for giving.
             </h2>
             <p className="mt-4 text-muted">
-              Pourik is a community of professionals who have built careers at
-              global marketplaces, big-tech ad platforms, leading retailers
-              and global agency networks. They bring their craft to Pourik out
-              of passion for building, and our AI-driven tools help them move
-              faster.
+              Pourik pieces, boxed in tissue and ribbon, with a name on each if
+              you like.
             </p>
-            <div className="mt-6">
-              <PrimaryButton href="/people">How our people work</PrimaryButton>
-            </div>
+            <a
+              href="#notify"
+              className="mt-6 inline-flex min-h-12 items-center rounded-full bg-ink px-6 text-sm font-semibold text-white transition-colors hover:bg-ink/85"
+            >
+              Tell me when gifts open
+            </a>
           </div>
-          <ul className="grid gap-4 sm:grid-cols-2">
-            {[
-              ["Marketplace operators", "People who have run catalogs, categories and seller programmes."],
-              ["Retail media specialists", "Ad buyers and strategists who have managed large, multi-market budgets."],
-              ["Ad-tech builders", "Product and engineering minds from programmatic and bid-tech platforms."],
-              ["Brand & agency strategists", "Planners and creatives from global agency networks."],
-            ].map(([t, c]) => (
-              <li key={t} className="rounded-2xl border border-line bg-background p-5">
-                <div className="font-display font-semibold">{t}</div>
-                <p className="mt-1 text-sm text-muted">{c}</p>
-              </li>
-            ))}
-          </ul>
+          <Image
+            src="/media/gifts.jpg"
+            alt="An open Pourik gift box holding a cream tumbler, a rose gold bottle and a candle"
+            width={1100}
+            height={640}
+            className="w-full rounded-2xl object-cover"
+          />
         </div>
       </section>
 
-      {/* Stories */}
-      <section className="container-px mx-auto max-w-6xl py-20">
-        <div className="max-w-2xl">
-          <Eyebrow>Success stories</Eyebrow>
-          <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight md:text-4xl">
-            Stories from our people, in their own words.
-          </h2>
-          <p className="mt-4 text-muted">
-            Our experts have each shaped growth for many brands across their
-            careers. We are writing those stories up with care, and with the
-            permissions they need.
-          </p>
-        </div>
-        <div className="mt-10 grid gap-6 sm:grid-cols-3">
-          <UpcomingCard title="Case studies" copy="Individual success stories from our experts, published soon." />
-          <UpcomingCard title="Client testimonials" copy="Words from the brands we work with, shared with their consent." />
-          <UpcomingCard title="Pourik brands" copy="Our own product lines, built on the same playbook." />
-        </div>
-        <div className="mt-8">
-          <Link href="/stories" className="text-sm font-semibold text-brand hover:text-brand-dark">
-            Visit the stories page →
-          </Link>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section className="border-t border-line/80">
-        <div className="container-px mx-auto max-w-6xl py-20">
-          <Eyebrow>Common questions</Eyebrow>
-          <h2 className="mt-3 mb-10 font-display text-3xl font-semibold tracking-tight md:text-4xl">
-            Straight answers.
-          </h2>
-          <FaqList limit={5} />
-          <div className="mt-8">
-            <Link href="/faq" className="text-sm font-semibold text-brand hover:text-brand-dark">
-              All questions →
-            </Link>
+      {/* Name story */}
+      <section id="story" className="container-px mx-auto max-w-6xl scroll-mt-20 py-20">
+        <Eyebrow>Our name</Eyebrow>
+        <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight md:text-4xl">
+          The overflow of wealth
+        </h2>
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="rounded-2xl border border-line bg-paper p-6">
+            <div className="font-display text-2xl font-semibold text-brand">Pour</div>
+            <p className="mt-2 text-sm text-muted">
+              From the Sanskrit <em>pūr</em> (पूर्): to fill completely, to
+              overflow. Abundance, poured where it counts.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-line bg-paper p-6">
+            <div className="font-display text-2xl font-semibold text-accent">Ik</div>
+            <p className="mt-2 text-sm text-muted">
+              <em>Ik</em> (ਇੱਕ), one: the first unit of value. In Mayan,{" "}
+              <em>Ik&apos;</em> is breath, the flow of life.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-line bg-paper p-6">
+            <div className="font-display text-2xl font-semibold text-brand">Pourik</div>
+            <p className="mt-2 text-sm text-muted">
+              The overflow of wealth. Take one unit of value and fill it until
+              it overflows.
+            </p>
           </div>
         </div>
       </section>
 
-      {/* Newsletter */}
-      <section className="border-t border-line/80 bg-paper">
-        <div className="container-px mx-auto grid max-w-6xl gap-8 py-16 md:grid-cols-2 md:items-center">
+      {/* Launch list */}
+      <section id="notify" className="scroll-mt-20 bg-ink text-white">
+        <div className="container-px mx-auto grid max-w-6xl items-center gap-8 py-16 md:grid-cols-2">
           <div>
-            <Eyebrow>Pourik Notes</Eyebrow>
-            <h2 className="mt-3 font-display text-2xl font-semibold tracking-tight md:text-3xl">
-              Marketplace insights, occasionally, in your inbox.
+            <h2 className="font-display text-2xl font-semibold tracking-tight md:text-3xl">
+              Be first when the store opens.
             </h2>
-            <p className="mt-3 text-sm text-muted">
-              Practical notes on ads, listings and marketplace changes. No
-              spam, and you can unsubscribe at any time.
+            <p className="mt-3 text-white/75">
+              One email when Pourik goes on sale. Nothing else.
             </p>
           </div>
-          <NewsletterForm />
+          <NotifyForm />
         </div>
-      </section>
-
-      <section className="container-px mx-auto max-w-6xl py-20">
-        <CtaBand
-          title="Ready to see where your marketplace spend is leaking?"
-          copy="We'll review your listings, ads and inventory and send you a short, prioritised list of what to fix first. Free, with no obligation."
-        />
       </section>
     </>
   );

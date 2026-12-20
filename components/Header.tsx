@@ -5,8 +5,8 @@ import { useState } from "react";
 import Logomark from "./Logomark";
 
 const nav = [
-  { href: "/solutions", label: "Solutions" },
-  { href: "/people", label: "Our People" },
+  { href: "/#make", label: "What we make" },
+  { href: "/#personalise", label: "Personalise" },
   { href: "/brands", label: "Our Brands" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
@@ -37,10 +37,10 @@ export default function Header() {
           ))}
         </nav>
         <Link
-          href="/audit"
+          href="/#notify"
           className="hidden rounded-full bg-brand px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-brand-dark md:inline-block"
         >
-          Get a free audit
+          Get notified
         </Link>
         <button
           type="button"
@@ -75,11 +75,11 @@ export default function Header() {
             ))}
             <li className="py-3">
               <Link
-                href="/audit"
+                href="/#notify"
                 onClick={close}
                 className="block rounded-full bg-brand px-4 py-3 text-center text-sm font-semibold text-ink"
               >
-                Get a free audit
+                Get notified
               </Link>
             </li>
           </ul>

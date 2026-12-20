@@ -6,10 +6,8 @@ import { submitForm, type SubmitState } from "@/lib/submit";
 import { FormError, FormSent, Honeypot } from "./FormStatus";
 
 const reasons = [
-  "Solutions inquiry",
-  "Free marketplace audit",
-  "Notify me about Pourik brands",
-  "Joining the Pourik expert network",
+  "Notify me when the store opens",
+  "Personalised or gift orders",
   "Something else",
 ];
 

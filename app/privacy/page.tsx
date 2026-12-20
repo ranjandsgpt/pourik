@@ -26,8 +26,7 @@ export default function PrivacyPage() {
       <ul>
         <li>
           <strong>Details you choose to send us</strong> through our forms or by
-          email: your name, work email, phone number (optional), brand or
-          company name, marketplace storefront or listing links, and your
+          email: your name, email, phone number (optional) and your
           message.
         </li>
         <li>
@@ -46,9 +45,8 @@ export default function PrivacyPage() {
 
       <h2>2. Why we use it</h2>
       <ul>
-        <li>To respond to your enquiry and prepare any audit you request.</li>
-        <li>To discuss, provide and manage our services if we work together.</li>
-        <li>To send Pourik Notes, only if you have subscribed.</li>
+        <li>To respond to your enquiry.</li>
+        <li>To send you one email when the store opens, only if you asked for it.</li>
         <li>To keep the Website secure and meet our legal obligations.</li>
       </ul>
       <p>
@@ -103,15 +101,14 @@ export default function PrivacyPage() {
         certain processing and to receive your data in a portable format.
       </p>
       <p>
-        To use any of these rights, or to unsubscribe from Pourik Notes, email{" "}
+        To use any of these rights, or to be removed from the launch list, email{" "}
         <a href={`mailto:${site.email}`}>{site.email}</a>. Withdrawing consent
         does not affect processing that took place before you withdrew it.
       </p>
 
       <h2>7. Children</h2>
       <p>
-        The Website and our services are meant for businesses and are not
-        directed at anyone under 18. We do not knowingly collect personal data
+        The Website is not directed at anyone under 18. We do not knowingly collect personal data
         from children. If you believe a child has sent us personal data, please
         contact us and we will delete it.
       </p>

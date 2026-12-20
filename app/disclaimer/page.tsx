@@ -7,58 +7,30 @@ export const metadata: Metadata = {
   alternates: { canonical: "/disclaimer" },
   title: "Disclaimer — Pourik",
   description:
-    "Important notes on results, trademarks, our experts' affiliations and AI-assisted content.",
+    "Important notes on Pourik products, pictures and trademarks.",
 };
 
 export default function DisclaimerPage() {
   return (
     <LegalPage title="Disclaimer">
-      <h2>Results</h2>
+      <h2>Products and pictures</h2>
       <p>
-        Pourik does not guarantee any sales, ranking, advertising or financial
-        result. Outcomes differ from brand to brand and depend on factors
-        outside our control. Past results, including any case study published
-        on this Website, do not guarantee future outcomes.
+        Pourik products are not on sale yet. Pictures on this Website show
+        Pourik designs before launch, and final products may differ. Prices,
+        availability and seller details will be published before any sale.
       </p>
 
-      <h2>Figures about our people</h2>
+      <h2>Trademarks</h2>
       <p>
-        Figures such as the number of brands our people have worked on, or
-        their years of experience, describe the combined individual careers of
-        experts in the Pourik network. They are not results delivered by
-        Pourik as a company.
+        Pourik is an independent business. Any third-party names on this
+        Website are trademarks of their respective owners and do not imply any
+        affiliation or endorsement.
       </p>
 
-      <h2>Our experts&apos; affiliations</h2>
+      <h2>General information only</h2>
       <p>
-        Experts in the Pourik network collaborate with us in their individual
-        capacity. Their current or former employers are not affiliated with
-        Pourik, have not endorsed Pourik, and are not responsible for our
-        services. Nothing on this Website represents the views of those
-        employers.
-      </p>
-
-      <h2>Marketplaces and trademarks</h2>
-      <p>
-        Pourik is an independent business. We are not affiliated with,
-        endorsed by or sponsored by Amazon, Walmart, TikTok, Shopee, Lazada,
-        Tokopedia or any other marketplace we mention. All trademarks belong to
-        their respective owners and are used only to describe where we offer
-        services.
-      </p>
-
-      <h2>AI-assisted work</h2>
-      <p>
-        We use AI-driven tools to support research and analysis. Our people
-        review the output, and recommendations are made by them, not by the
-        tools alone.
-      </p>
-
-      <h2>Not legal, tax or financial advice</h2>
-      <p>
-        Content on this Website is general information about marketplace
-        growth. It is not legal, tax, accounting or investment advice. Please
-        consult a qualified professional for those matters.
+        Content on this Website is general information about Pourik and its
+        products. It is not legal, tax, accounting or investment advice.
       </p>
 
       <h2>Questions</h2>

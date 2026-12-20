@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 
@@ -6,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
   title: "Contact — Pourik",
   description:
-    "Contact Pourik about marketplace consulting, joining our expert network, or updates on Pourik-owned brands.",
+    "Contact Pourik about our tumblers, bottles, home decor, personalised pieces or gifts.",
 };
 
 export default function ContactPage() {
@@ -16,12 +15,11 @@ export default function ContactPage() {
         Contact
       </p>
       <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight md:text-5xl">
-        Let&apos;s talk marketplace growth.
+        Say hello to Pourik.
       </h1>
       <p className="mt-6 text-lg text-muted">
-        Ask about consulting, join our expert network, or get notified when
-        our first product line launches. For a free audit, use the{" "}
-        <Link href="/audit" className="font-medium text-brand">audit request form</Link>.
+        Questions about our pieces, personalisation or gifts? Want to hear when
+        the store opens? Send us a note.
       </p>
 
       <div className="mt-12">
