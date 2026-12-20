@@ -9,7 +9,7 @@ const nav = [
   { href: "/#personalise", label: "Personalise" },
   { href: "/brands", label: "Our Brands" },
   { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
+  { href: "https://yevorika.com/contact", label: "Contact" },
 ];
 
 export default function Header() {

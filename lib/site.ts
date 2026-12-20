@@ -6,9 +6,7 @@ export const site = {
   locations: ["Bangalore, India", "London, UK"],
   upcomingLocations: ["USA"],
   email: "hello@pourik.com",
-  grievanceEmail: "hello@pourik.com",
   url: "https://www.pourik.com",
-  lastUpdated: "20 December 2026",
   // Form submissions are delivered by FormSubmit (formsubmit.co) to this
   // endpoint. After activation, FormSubmit issues a random alias you can
   // swap in here to keep the email address out of the page source.

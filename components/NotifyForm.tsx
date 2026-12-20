@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import { submitForm, type SubmitState } from "@/lib/submit";
 import { FormError, Honeypot } from "./FormStatus";
@@ -55,7 +54,7 @@ export default function NotifyForm() {
         <input type="checkbox" required className="mt-0.5 accent-[var(--brand)]" />
         <span>
           I agree to one email from Pourik when the store opens. See our{" "}
-          <Link href="/privacy" className="text-brand underline">Privacy Policy</Link>.
+          <a href="https://yevorika.com/legal#privacy" className="text-brand underline">Privacy Policy</a>.
         </span>
       </label>
       <FormError state={state} />

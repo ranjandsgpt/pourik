@@ -6,10 +6,10 @@ const links = [
   ["/#make", "What we make"],
   ["/brands", "Our Brands"],
   ["/about", "About"],
-  ["/contact", "Contact"],
-  ["/privacy", "Privacy Policy"],
-  ["/terms", "Terms of Use"],
-  ["/disclaimer", "Disclaimer"],
+  ["https://yevorika.com/contact", "Contact"],
+  ["https://yevorika.com/legal#privacy", "Privacy Policy"],
+  ["https://yevorika.com/legal#terms", "Terms of Use"],
+  ["https://yevorika.com/legal#disclaimer", "Disclaimer"],
 ];
 
 export default function Footer() {
