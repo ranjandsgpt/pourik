@@ -15,6 +15,10 @@ export const site = {
   social: [] as { label: string; href: string }[],
 };
 
+// Shown in the footer and on the home page (Ranjan, 21 Dec 2026).
+export const brandThemeDisclaimer =
+  "Pourik is a brand theme created by Yevorika to help the brands we work with understand what we do. Products and pictures on this site are for illustration.";
+
 // What Pourik makes. Only list product lines Ranjan has confirmed.
 // No product names, prices or reviews until products go on sale.
 export const collections = [

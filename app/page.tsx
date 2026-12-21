@@ -4,7 +4,7 @@ import { Eyebrow } from "@/components/Blocks";
 import EngravePreview from "@/components/EngravePreview";
 import Film from "@/components/Film";
 import NotifyForm from "@/components/NotifyForm";
-import { collections } from "@/lib/site";
+import { brandThemeDisclaimer, collections } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -33,6 +33,7 @@ export default function Home() {
             >
               Tell me when it opens
             </a>
+            <p className="mt-6 max-w-lg text-xs text-white/60">{brandThemeDisclaimer}</p>
           </div>
           <div className="min-w-0">
             <Film />
