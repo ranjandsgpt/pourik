@@ -17,14 +17,14 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Pourik: custom tumblers, bottles and home decor",
+  title: "Pourik: a demonstration brand by Yevorika",
   description:
-    "Pourik makes custom tumblers, bottles, home decor and gifts, personalised one by one. The store is coming soon.",
+    "Pourik is a demonstration brand created by Yevorika to show how we build and present a brand across marketplaces.",
   metadataBase: new URL("https://www.pourik.com"),
   openGraph: {
-    title: "Pourik: custom tumblers, bottles and home decor",
+    title: "Pourik: a demonstration brand by Yevorika",
     description:
-      "Custom tumblers, bottles, home decor and gifts, personalised one by one. Coming soon.",
+      "A demonstration brand created by Yevorika to show how we build and present a brand across marketplaces.",
     url: "https://www.pourik.com",
     siteName: "Pourik",
     type: "website",

@@ -3,9 +3,6 @@ import Logomark from "./Logomark";
 import { brandThemeDisclaimer, site } from "@/lib/site";
 
 const links = [
-  ["/#make", "What we make"],
-  ["/brands", "Our Brands"],
-  ["/about", "About"],
   ["https://yevorika.com/contact", "Contact"],
   ["https://yevorika.com/legal#privacy", "Privacy Policy"],
   ["https://yevorika.com/legal#terms", "Terms of Use"],
@@ -23,7 +20,7 @@ export default function Footer() {
               <span className="font-display text-lg font-semibold">POURIK</span>
             </div>
             <p className="mt-3 max-w-xs text-sm text-muted">
-              Custom tumblers, bottles and home decor, personalised one by one.
+              A demonstration brand by Yevorika.
             </p>
             <a href={`mailto:${site.email}`} className="mt-4 inline-block text-sm font-medium hover:text-brand">
               {site.email}
