@@ -1,7 +1,7 @@
 export const dynamic = "force-static";
 import { ImageResponse } from "next/og";
 
-export const alt = "Pourik: custom tumblers, bottles and home decor.";
+export const alt = "Pourik: a demonstration brand by Yevorika.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -35,10 +35,10 @@ export default function Image() {
           <div style={{ fontSize: 72, fontWeight: 700, letterSpacing: -1 }}>POURIK</div>
         </div>
         <div style={{ marginTop: 48, fontSize: 64, fontWeight: 700, letterSpacing: -1 }}>
-          Made to be yours.
+          Meet Pourik.
         </div>
         <div style={{ marginTop: 20, fontSize: 30, color: "#5b6270" }}>
-          Custom tumblers, bottles and home decor, personalised one by one
+          How Yevorika builds and presents a brand across marketplaces
         </div>
         <div
           style={{
@@ -49,7 +49,7 @@ export default function Image() {
             color: "#c79a2b",
           }}
         >
-          THE STORE IS COMING SOON
+          A DEMONSTRATION BRAND BY YEVORIKA
         </div>
       </div>
     ),

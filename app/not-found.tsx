@@ -19,8 +19,7 @@ export default function NotFound() {
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-4">
         <PrimaryButton href="/">Go to the home page</PrimaryButton>
-        <GhostButton href="/#make">See what we make</GhostButton>
-        <GhostButton href="https://yevorika.com/contact">Contact us</GhostButton>
+        <GhostButton href="mailto:hello@yevorika.com">hello@yevorika.com</GhostButton>
       </div>
     </div>
   );
