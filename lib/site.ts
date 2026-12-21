@@ -5,12 +5,8 @@ export const site = {
   address: "Bangalore, India",
   locations: ["Bangalore, India", "London, UK"],
   upcomingLocations: ["USA"],
-  email: "hello@pourik.com",
+  email: "hello@yevorika.com",
   url: "https://www.pourik.com",
-  // Form submissions are delivered by FormSubmit (formsubmit.co) to this
-  // endpoint. After activation, FormSubmit issues a random alias you can
-  // swap in here to keep the email address out of the page source.
-  formEndpoint: "https://formsubmit.co/ajax/hello@pourik.com",
   // Pourik has no social pages yet (no LinkedIn, Ranjan 20 Dec 2026).
   social: [] as { label: string; href: string }[],
 };

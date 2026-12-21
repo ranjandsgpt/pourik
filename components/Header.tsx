@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Logomark from "./Logomark";
+import { site } from "@/lib/site";
 
-// For now the site is one page (the film), so the header is the logo and Contact.
+// For now the site is one page (the film), so the header is the logo and the contact email.
 export default function Header() {
   return (
     <header className="border-b border-line/80 bg-background">
@@ -11,10 +12,10 @@ export default function Header() {
           <span className="font-display text-xl font-semibold tracking-tight">POURIK</span>
         </Link>
         <a
-          href="https://yevorika.com/contact"
+          href={`mailto:${site.email}`}
           className="text-sm font-medium text-foreground/80 transition-colors hover:text-brand"
         >
-          Contact
+          {site.email}
         </a>
       </div>
     </header>

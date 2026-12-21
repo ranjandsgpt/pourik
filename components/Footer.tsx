@@ -3,7 +3,6 @@ import Logomark from "./Logomark";
 import { brandThemeDisclaimer, site } from "@/lib/site";
 
 const links = [
-  ["https://yevorika.com/contact", "Contact"],
   ["https://yevorika.com/legal#privacy", "Privacy Policy"],
   ["https://yevorika.com/legal#terms", "Terms of Use"],
   ["https://yevorika.com/legal#disclaimer", "Disclaimer"],
